@@ -8,7 +8,7 @@
 	<meta name="mobile-web-app-capable" content="yes">
 	<!-- The above 5 meta tags *must* come first in the head; any other head content must come *after* these tags -->
 
-	<link rel="preload" as="fetch" crossorigin href="archive/archive_files.json?v=1797237195">
+	<link rel="preload" as="fetch" crossorigin href="archive/archive_files.json?v=1797264371">
 
 
 	<link rel="preload" as="fetch" crossorigin href="CapitalQuestDefoldPrototyp_wasm.js">
@@ -153,10 +153,10 @@
 			window.globalThis = window;
 		}
 	</script>
-	<script id='engine-loader' type='text/javascript' src="dmloader.js?v=1797237195"></script>
+	<script id='engine-loader' type='text/javascript' src="dmloader.js?v=1797264371"></script>
 	<script id='engine-setup' type='text/javascript'>
 		CUSTOM_PARAMETERS.archive_location_filter = function (path, attempt) {
-			return "archive" + path + "?v=1797237195" + (attempt ? "&a=" + attempt : "");
+			return "archive" + path + "?v=1797264371" + (attempt ? "&a=" + attempt : "");
 		};
 		// From here you can configure game startup parameters via the CUSTOM_PARAMETERS object,
 		// override ProgressView to create your own loader. See dmloader.js for more details.
@@ -169,7 +169,7 @@
 		else {
 			fetch("nachladen.txt?t=" + Date.now()).then(function (r) { return r.text(); }).then(function (t) {
 				var v = ((t.split("\n")[0] || "").split(" ")[1] || "").trim();
-				if (v && v !== "1797237195" && location.search.indexOf("v=" + v) < 0) {
+				if (v && v !== "1797264371" && location.search.indexOf("v=" + v) < 0) {
 					location.replace(location.pathname + "?v=" + v + location.hash);
 					return;
 				}
