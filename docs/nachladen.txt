@@ -1,7 +1,7 @@
-v 1797282745
-game_lu.zip 13555890
-pack aegypten pack_aegypten.zip 658112
-pack argentinien pack_argentinien.zip 603986
+v 1797285835
+game_lu.zip 13556646
+pack aegypten pack_aegypten.zip 653885
+pack argentinien pack_argentinien.zip 471158
 pack australien pack_australien.zip 397999
 pack botswana pack_botswana.zip 119689
 pack brasilien pack_brasilien.zip 332065
@@ -18,17 +18,17 @@ pack iran pack_iran.zip 586496
 pack israel_palaestina pack_israel_palaestina.zip 370687
 pack italien pack_italien.zip 522719
 pack japan pack_japan.zip 795214
-pack kanada pack_kanada.zip 373272
+pack kanada pack_kanada.zip 733860
 pack kenia pack_kenia.zip 4027345
 pack kolumbien pack_kolumbien.zip 3977714
 pack marokko pack_marokko.zip 166426
 pack neuseeland pack_neuseeland.zip 291113
-pack peru pack_peru.zip 494589
+pack peru pack_peru.zip 498944
 pack portugal pack_portugal.zip 1915792
 pack rumaenien pack_rumaenien.zip 1056031
 pack russland pack_russland.zip 275758
 pack samoa pack_samoa.zip 585010
-pack schweden pack_schweden.zip 4136478
+pack schweden pack_schweden.zip 4196040
 pack schweiz pack_schweiz.zip 36806
 pack senegal pack_senegal.zip 224736
 pack singapur pack_singapur.zip 3908337
