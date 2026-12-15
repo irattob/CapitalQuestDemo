@@ -1,6 +1,6 @@
-v 1797285835
-game_lu.zip 13556646
-pack aegypten pack_aegypten.zip 653885
+v 1797293286
+game_lu.zip 13678713
+pack aegypten pack_aegypten.zip 1212512
 pack argentinien pack_argentinien.zip 471158
 pack australien pack_australien.zip 397999
 pack botswana pack_botswana.zip 119689
@@ -9,7 +9,7 @@ pack brickisles pack_brickisles.zip 762689
 pack china pack_china.zip 927106
 pack daenemark pack_daenemark.zip 26405
 pack deutschland pack_deutschland.zip 1053186
-pack finnland pack_finnland.zip 5903765
+pack finnland pack_finnland.zip 6013470
 pack ghana pack_ghana.zip 402365
 pack grossbritannien pack_grossbritannien.zip 1262923
 pack holland pack_holland.zip 270295
@@ -17,17 +17,21 @@ pack indien pack_indien.zip 102955
 pack iran pack_iran.zip 586496
 pack israel_palaestina pack_israel_palaestina.zip 370687
 pack italien pack_italien.zip 522719
-pack japan pack_japan.zip 795214
-pack kanada pack_kanada.zip 733860
+pack japan pack_japan.zip 791856
+pack kanada pack_kanada.zip 705108
 pack kenia pack_kenia.zip 4027345
 pack kolumbien pack_kolumbien.zip 3977714
 pack marokko pack_marokko.zip 166426
+pack mexiko pack_mexiko.zip 580902
+pack mond pack_mond.zip 156964
 pack neuseeland pack_neuseeland.zip 291113
+pack oesterreich pack_oesterreich.zip 247945
 pack peru pack_peru.zip 498944
+pack polen pack_polen.zip 367219
 pack portugal pack_portugal.zip 1915792
 pack rumaenien pack_rumaenien.zip 1056031
 pack russland pack_russland.zip 275758
-pack samoa pack_samoa.zip 585010
+pack samoa pack_samoa.zip 573403
 pack schweden pack_schweden.zip 4196040
 pack schweiz pack_schweiz.zip 36806
 pack senegal pack_senegal.zip 224736
@@ -38,5 +42,7 @@ pack taiwan pack_taiwan.zip 451982
 pack thailand pack_thailand.zip 1793863
 pack tuerkei pack_tuerkei.zip 1206484
 pack ukraine pack_ukraine.zip 1331430
-pack usa pack_usa.zip 2469894
+pack ungarn pack_ungarn.zip 41035
+pack usa pack_usa.zip 2469938
 pack vietnam pack_vietnam.zip 470492
+pack weltraum pack_weltraum.zip 956958
