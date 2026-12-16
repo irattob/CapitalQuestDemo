@@ -1,6 +1,7 @@
-v 1797425803
-game_lu.zip 14069666
+v 1797434750
+game_lu.zip 14603396
 pack aegypten pack_aegypten.zip 1212649
+pack antarktis pack_antarktis.zip 1183311
 pack argentinien pack_argentinien.zip 471285
 pack australien pack_australien.zip 397999
 pack bhutan pack_bhutan.zip 613503
