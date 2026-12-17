@@ -414,12 +414,12 @@ var EngineLoader = {
         const pthread = Module['isWASMPthreadSupported'];
         return {
             script: {
-                url: exeName + (pthread ? "_pthread_wasm.js" : "_wasm.js") + "?v=1797484581",
+                url: exeName + (pthread ? "_pthread_wasm.js" : "_wasm.js") + "?v=1797538042",
                 size: pthread ? this.wasmjs_pthread_size : this.wasmjs_size,
                 sha1: pthread ? this.wasmjs_pthread_sha1 : this.wasmjs_sha1
             },
             wasm: {
-                url: exeName + (pthread ? "_pthread.wasm" : ".wasm") + "?v=1797484581",
+                url: exeName + (pthread ? "_pthread.wasm" : ".wasm") + "?v=1797538042",
                 size: pthread ? this.wasm_pthread_size : this.wasm_size,
                 sha1: pthread ? this.wasm_pthread_sha1 : this.wasm_sha1
             },
