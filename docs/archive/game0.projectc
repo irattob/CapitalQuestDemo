@@ -143,7 +143,7 @@ max_instances = 4096
 max_input_stack_entries = 16
 
 [collection_proxy]
-max_count = 64
+max_count = 128
 
 [collectionfactory]
 max_count = 128

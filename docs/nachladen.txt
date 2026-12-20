@@ -1,5 +1,5 @@
-v 1797798615
-game_lu.zip 15187611
+v 1797808322
+game_lu.zip 15237290
 pack aegypten pack_aegypten.zip 1212727
 pack antarktis pack_antarktis.zip 1183342
 pack argentinien pack_argentinien.zip 471316
@@ -27,13 +27,14 @@ pack italien pack_italien.zip 523024
 pack japan pack_japan.zip 792025
 pack kanada pack_kanada.zip 705266
 pack kenia pack_kenia.zip 5847129
+pack kirgisistan pack_kirgisistan.zip 231581
 pack kolumbien pack_kolumbien.zip 3977714
-pack laos pack_laos.zip 562887
+pack laos pack_laos.zip 561578
 pack madagaskar pack_madagaskar.zip 265955
 pack malaysia pack_malaysia.zip 199850
 pack marokko pack_marokko.zip 166426
 pack mexiko pack_mexiko.zip 1605024
-pack mond pack_mond.zip 157725
+pack mond pack_mond.zip 177043
 pack neuseeland pack_neuseeland.zip 291282
 pack norwegen pack_norwegen.zip 1808827
 pack oesterreich pack_oesterreich.zip 250539
@@ -50,7 +51,7 @@ pack schweiz pack_schweiz.zip 36975
 pack senegal pack_senegal.zip 224904
 pack singapur pack_singapur.zip 3908505
 pack spanien pack_spanien.zip 567030
-pack sterne pack_sterne.zip 1640959
+pack sterne pack_sterne.zip 1650040
 pack suedkorea pack_suedkorea.zip 742367
 pack taiwan pack_taiwan.zip 452151
 pack thailand pack_thailand.zip 1794031
