@@ -399,9 +399,9 @@ var FileLoader = {
 var EngineLoader = {
     arc_sha1: "",
     wasm_sha1: "",
-    wasm_size: 3026820,
+    wasm_size: 3027476,
     wasmjs_sha1: "",
-    wasmjs_size: 255699,
+    wasmjs_size: 257022,
     wasm_pthread_sha1: "",
     wasm_pthread_size: 2000000,
     wasmjs_pthread_sha1: "",
@@ -414,12 +414,12 @@ var EngineLoader = {
         const pthread = Module['isWASMPthreadSupported'];
         return {
             script: {
-                url: exeName + (pthread ? "_pthread_wasm.js" : "_wasm.js") + "?v=1797686489",
+                url: exeName + (pthread ? "_pthread_wasm.js" : "_wasm.js") + "?v=1797798615",
                 size: pthread ? this.wasmjs_pthread_size : this.wasmjs_size,
                 sha1: pthread ? this.wasmjs_pthread_sha1 : this.wasmjs_sha1
             },
             wasm: {
-                url: exeName + (pthread ? "_pthread.wasm" : ".wasm") + "?v=1797686489",
+                url: exeName + (pthread ? "_pthread.wasm" : ".wasm") + "?v=1797798615",
                 size: pthread ? this.wasm_pthread_size : this.wasm_size,
                 sha1: pthread ? this.wasm_pthread_sha1 : this.wasm_sha1
             },
