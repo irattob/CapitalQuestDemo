@@ -1,5 +1,5 @@
-v 1798313229
-game_lu.zip 18527430
+v 1798318022
+game_lu.zip 19825042
 pack aegypten pack_aegypten.zip 1212770
 pack aequatorialguinea pack_aequatorialguinea.zip 445180
 pack aethiopien pack_aethiopien.zip 290485
@@ -196,6 +196,6 @@ pack vanuatu pack_vanuatu.zip 172744
 pack vatikan pack_vatikan.zip 2448527
 pack venezuela pack_venezuela.zip 125334
 pack vietnam pack_vietnam.zip 390166
-pack weltraum pack_weltraum.zip 2788582
+pack weltraum pack_weltraum.zip 2770368
 pack zentralafrika pack_zentralafrika.zip 708741
 pack zypern pack_zypern.zip 247196
