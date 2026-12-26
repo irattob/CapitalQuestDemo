@@ -1,5 +1,5 @@
-v 1798159832
-game_lu.zip 17908411
+v 1798275673
+game_lu.zip 17923872
 pack aegypten pack_aegypten.zip 1212748
 pack aequatorialguinea pack_aequatorialguinea.zip 445158
 pack aethiopien pack_aethiopien.zip 290463
@@ -51,14 +51,14 @@ pack eswatini pack_eswatini.zip 497028
 pack fidschi pack_fidschi.zip 153875
 pack finnland pack_finnland.zip 6045068
 pack gabun pack_gabun.zip 607881
-pack gambia pack_gambia.zip 347376
+pack gambia pack_gambia.zip 686297
 pack georgien pack_georgien.zip 216183
 pack ghana pack_ghana.zip 405313
 pack grenada pack_grenada.zip 560553
 pack griechenland pack_griechenland.zip 592532
 pack grossbritannien pack_grossbritannien.zip 1263443
 pack guatemala pack_guatemala.zip 207175
-pack guinea pack_guinea.zip 463558
+pack guinea pack_guinea.zip 466948
 pack guineabissau pack_guineabissau.zip 587719
 pack guyana pack_guyana.zip 328909
 pack haiti pack_haiti.zip 420555
@@ -79,7 +79,7 @@ pack jordanien pack_jordanien.zip 393685
 pack kambodscha pack_kambodscha.zip 507930
 pack kamerun pack_kamerun.zip 541026
 pack kanada pack_kanada.zip 705287
-pack kapverde pack_kapverde.zip 542691
+pack kapverde pack_kapverde.zip 551455
 pack kasachstan pack_kasachstan.zip 204134
 pack katar pack_katar.zip 520426
 pack kenia pack_kenia.zip 5847150
@@ -115,7 +115,7 @@ pack mexiko pack_mexiko.zip 1605045
 pack mikronesien pack_mikronesien.zip 320451
 pack moldau pack_moldau.zip 391933
 pack monaco pack_monaco.zip 175629
-pack mond pack_mond.zip 180027
+pack mond pack_mond.zip 180073
 pack mongolei pack_mongolei.zip 117663
 pack montenegro pack_montenegro.zip 136916
 pack mosambik pack_mosambik.zip 161216
@@ -130,7 +130,7 @@ pack nigeria pack_nigeria.zip 1471341
 pack nordkorea pack_nordkorea.zip 531919
 pack nordmazedonien pack_nordmazedonien.zip 629214
 pack norwegen pack_norwegen.zip 3130073
-pack oesterreich pack_oesterreich.zip 250560
+pack oesterreich pack_oesterreich.zip 1219233
 pack oman pack_oman.zip 516462
 pack osttimor pack_osttimor.zip 180148
 pack pakistan pack_pakistan.zip 857259
@@ -163,12 +163,12 @@ pack slowenien pack_slowenien.zip 139404
 pack somalia pack_somalia.zip 1963957
 pack spanien pack_spanien.zip 567051
 pack srilanka pack_srilanka.zip 754920
-pack sterne pack_sterne.zip 1916397
+pack sterne pack_sterne.zip 1916443
 pack stkitts pack_stkitts.zip 349310
 pack stlucia pack_stlucia.zip 508732
 pack stvincent pack_stvincent.zip 540561
 pack sudan pack_sudan.zip 135851
-pack suedafrika pack_suedafrika.zip 8350347
+pack suedafrika pack_suedafrika.zip 8360591
 pack suedkorea pack_suedkorea.zip 742388
 pack suedsudan pack_suedsudan.zip 442326
 pack suriname pack_suriname.zip 213367
@@ -193,7 +193,7 @@ pack uruguay pack_uruguay.zip 244113
 pack usa pack_usa.zip 2677840
 pack usbekistan pack_usbekistan.zip 219219
 pack vanuatu pack_vanuatu.zip 172722
-pack vatikan pack_vatikan.zip 2952040
+pack vatikan pack_vatikan.zip 140906
 pack venezuela pack_venezuela.zip 125312
 pack vietnam pack_vietnam.zip 390144
 pack weltraum pack_weltraum.zip 2843227

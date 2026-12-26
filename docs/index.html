@@ -1,6 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+/* Lade-Protokoll (nur localhost und Test-Link): sammelt Zeilen und schickt sie an tools/serve_web.py -> logs/laden.log.
+   Faellt die Verbindung aus, bleiben die Zeilen liegen und kommen nach, sobald sie wieder steht. */
+(function () {
+	if (!/^(localhost|127\.0\.0\.1|.*\.trycloudflare\.com)$/.test(location.hostname)) return;
+	var t0 = performance.now(), sid = Math.random().toString(36).slice(2, 6), q = [], busy = false, lost = 0, errs = 0;
+	window.cqLog = function (was, d) {
+		q.push({ s: +((performance.now() - t0) / 1000).toFixed(1), was: was, d: d || {} });
+		if (q.length > 600) { q.splice(0, 100); lost += 100; }
+	};
+	function send(last) {
+		if (!q.length || (busy && !last)) return;
+		var part = q.slice(0, 60), body = JSON.stringify({ sid: sid, lost: lost, z: part });
+		if (last) { try { if (navigator.sendBeacon("ladelog", body)) q.splice(0, part.length); } catch (e) {} return; }
+		busy = true;
+		var c = window.AbortController ? new AbortController() : null, to = setTimeout(function () { if (c) c.abort(); }, 8000);
+		fetch("ladelog", { method: "POST", body: body, signal: c ? c.signal : undefined }).then(function (r) {
+			if (r.ok) q.splice(0, part.length);
+		}).catch(function () {}).then(function () { clearTimeout(to); busy = false; });
+	}
+	setInterval(send, 700);
+	function err(k, m) { if (errs++ < 40) cqLog(k, { text: String(m).slice(0, 400) }); }
+	addEventListener("error", function (e) { err("js_fehler", e.message || (e.target && (e.target.src || e.target.href)) || "?"); }, true);
+	addEventListener("unhandledrejection", function (e) { err("js_fehler", e.reason); });
+	["error", "warn"].forEach(function (k) {
+		var f = console[k];
+		console[k] = function () { err("konsole_" + k, Array.prototype.join.call(arguments, " ")); return f.apply(console, arguments); };
+	});
+	addEventListener("offline", function () { cqLog("offline"); });
+	addEventListener("online", function () { cqLog("online"); });
+	document.addEventListener("visibilitychange", function () { cqLog(document.hidden ? "im_hintergrund" : "wieder_vorn"); if (document.hidden) send(true); });
+	addEventListener("pagehide", function () { cqLog("seite_verlassen"); send(true); });
+	var n = navigator.connection || {};
+	cqLog("seite_offen", { url: location.search + location.hash, netz: n.effectiveType, mbit: n.downlink, bild: innerWidth + "x" + innerHeight + "@" + devicePixelRatio, ram_gb: navigator.deviceMemory });
+})();
+</script>
+<script>
+/* Vollbild (Einstellungen, main/settings.gui_script) und Schutz vor dem versehentlichen "Zurueck" beim Wischen vom Rand.
+   cqVollbild(1|0) schaltet um und merkt sich die Wahl; cqVollbildStand() -> "1" an, "0" aus, "" geht hier nicht (iPhone). */
+(function () {
+	var KEY = "cq_vollbild", el = document.documentElement;
+	var req = el.requestFullscreen || el.webkitRequestFullscreen, exit = document.exitFullscreen || document.webkitExitFullscreen;
+	var kann = !!req && (document.fullscreenEnabled || document.webkitFullscreenEnabled || false);
+	function ist() { return !!(document.fullscreenElement || document.webkitFullscreenElement); }
+	function will() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
+	function rein() { try { var p = req.call(el, { navigationUI: "hide" }); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+	window.cqVollbildStand = function () { return kann ? (will() ? "1" : "0") : ""; };
+	window.cqVollbild = function (an) {
+		if (!kann) return;
+		try { localStorage.setItem(KEY, an ? "1" : "0"); } catch (e) {}
+		if (an && !ist()) rein();
+		if (!an && ist()) { try { var p = exit.call(document); if (p && p.catch) p.catch(function () {}); } catch (e) {} }
+	};
+	/* Ein zusaetzlicher Eintrag im Verlauf faengt das erste "Zurueck" ab; die naechste Beruehrung legt ihn neu an.
+	   (Browser zaehlen den Eintrag nur, wenn er aus einer Beruehrung entsteht.) Zweimal zurueck verlaesst die Seite. */
+	var da = false;
+	function sichern() {
+		if (!da) { da = true; try { history.pushState({ cq: 1 }, "", location.href); } catch (e) {} }
+		if (kann && will() && !ist()) rein();
+	}
+	addEventListener("popstate", function () { da = false; });
+	addEventListener("touchend", sichern, true);
+	addEventListener("mouseup", function () { if (kann && will() && !ist()) rein(); }, true);
+	var s = document.createElement("style");
+	s.textContent = "html,body{overscroll-behavior:none}";
+	document.head.appendChild(s);
+})();
+</script>
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0, minimal-ui, shrink-to-fit=no, viewport-fit=cover">
@@ -8,7 +76,7 @@
 	<meta name="mobile-web-app-capable" content="yes">
 	<!-- The above 5 meta tags *must* come first in the head; any other head content must come *after* these tags -->
 
-	<link rel="preload" as="fetch" crossorigin href="archive/archive_files.json?v=1798159832">
+	<link rel="preload" as="fetch" crossorigin href="archive/archive_files.json?v=1798275673">
 
 
 	<link rel="preload" as="fetch" crossorigin href="CapitalQuestDefoldPrototyp_wasm.js">
@@ -153,10 +221,10 @@
 			window.globalThis = window;
 		}
 	</script>
-	<script id='engine-loader' type='text/javascript' onload="try{sessionStorage.removeItem('dl')}catch(e){}" onerror="try{var n=+(sessionStorage.getItem('dl')||0);if(n<4){sessionStorage.setItem('dl',n+1);setTimeout(function(){location.reload()},800+800*n)}}catch(e){}" src="dmloader.js?v=1798159832"></script>
+	<script id='engine-loader' type='text/javascript' onload="try{sessionStorage.removeItem('dl')}catch(e){}" onerror="try{var n=+(sessionStorage.getItem('dl')||0);if(n<4){sessionStorage.setItem('dl',n+1);setTimeout(function(){location.reload()},800+800*n)}}catch(e){}" src="dmloader.js?v=1798275673"></script>
 	<script id='engine-setup' type='text/javascript'>
 		CUSTOM_PARAMETERS.archive_location_filter = function (path, attempt) {
-			return "archive" + path + "?v=1798159832" + (attempt ? "&a=" + attempt : "");
+			return "archive" + path + "?v=1798275673" + (attempt ? "&a=" + attempt : "");
 		};
 		// From here you can configure game startup parameters via the CUSTOM_PARAMETERS object,
 		// override ProgressView to create your own loader. See dmloader.js for more details.
@@ -169,7 +237,7 @@
 		else {
 			fetch("nachladen.txt?t=" + Date.now()).then(function (r) { return r.text(); }).then(function (t) {
 				var v = ((t.split("\n")[0] || "").split(" ")[1] || "").trim();
-				if (v && v !== "1798159832" && location.search.indexOf("v=" + v) < 0) {
+				if (v && v !== "1798275673" && location.search.indexOf("v=" + v) < 0) {
 					location.replace(location.pathname + "?v=" + v + location.hash);
 					return;
 				}
